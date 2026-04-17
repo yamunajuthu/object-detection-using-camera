@@ -1,22 +1,22 @@
-# 🎯 Object Detection Using Camera
+# Object Detection Using Camera
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements a **real-time object detection system** using a camera, powered by **Artificial Intelligence (AI)** and **Machine Learning (ML)** techniques. It captures live video input and detects objects with high accuracy, displaying results instantly on the screen.
 
 ---
 
-## 🚀 Features
+## Features
 
-* 📷 Real-time object detection using webcam
-* 🤖 AI/ML-based object recognition
-* 🎯 High accuracy detection with pre-trained models
-* ⚡ Fast processing and live output display
-* 🖥️ User-friendly interface
+*  Real-time object detection using webcam
+*  AI/ML-based object recognition
+*  High accuracy detection with pre-trained models
+*  Fast processing and live output display
+*  User-friendly interface
 
 ---
 
-## 🧠 Technologies Used
+##  Technologies Used
 
 * Python
 * OpenCV
@@ -26,7 +26,7 @@ This project implements a **real-time object detection system** using a camera, 
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 1. The system accesses the webcam to capture live video.
 2. Each frame is processed using a trained ML model.
@@ -35,7 +35,7 @@ This project implements a **real-time object detection system** using a camera, 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 object-detection-using-camera/
@@ -49,7 +49,7 @@ object-detection-using-camera/
 
 ---
 
-## ▶️ Installation & Setup
+##  Installation & Setup
 
 1. Clone the repository:
 
@@ -71,7 +71,7 @@ object-detection-using-camera/
    ```bash
    python main.py
    ```
-## 📸 Output
+##  Output
 
 * Displays live video feed with detected objects
 * Shows object labels and confidence scores
@@ -79,19 +79,19 @@ object-detection-using-camera/
 <img width="699" height="345" alt="WhatsApp Image 2026-04-17 at 7 24 57 PM" src="https://github.com/user-attachments/assets/b8616229-722c-4c8a-a98d-7c0e51866217" />
 
 
-## 📈 Future Enhancements
+##  Future Enhancements
 
 * Improve detection accuracy using custom datasets
 * Add face recognition module
 * Deploy as a web application
 * Optimize performance for low-end devices
-## 💼 Use Cases
+##  Use Cases
 
 * Smart surveillance systems
 * Automated attendance systems
 * Security monitoring
 * AI-based automation applications
-## 🙋‍♂️ Author
+##  Author
 
 **JUTHU YAMUNA**
 
