@@ -75,6 +75,10 @@ object-detection-using-camera/
 
 * Displays live video feed with detected objects
 * Shows object labels and confidence scores
+<img width="688" height="356" alt="WhatsApp Image 2026-04-17 at 7 24 13 PM" src="https://github.com/user-attachments/assets/41d407be-9e3e-4fed-8d9c-3b2ab8b125b9" />
+<img width="699" height="345" alt="WhatsApp Image 2026-04-17 at 7 24 57 PM" src="https://github.com/user-attachments/assets/b8616229-722c-4c8a-a98d-7c0e51866217" />
+
+
 ## 📈 Future Enhancements
 
 * Improve detection accuracy using custom datasets
